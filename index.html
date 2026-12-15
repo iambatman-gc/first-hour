@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <title>FIRST HOUR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="stage">
+  <aside class="aside" aria-label="About this prototype">
+    <div class="kicker">PROTOTYPE 0.1 · CLICKABLE, NOT LIVE</div>
+    <h1>FIRST HOUR</h1>
+    <p class="dek">A companion for people being blackmailed with intimate images, including images made or altered with AI. It listens first, then helps with one safe step at a time: stop, save evidence, report, get support.</p>
+    <section>
+      <h3>Try this</h3>
+      <ul>
+        <li>Tap “They are demanding money” in the chat and follow the replies.</li>
+        <li>Switch between EN and UR (Roman Urdu) in the app header.</li>
+        <li>Open Evidence and watch the case summary change as you edit it.</li>
+        <li>Tap Quick exit, or press Esc twice, to see the disguise screen.</li>
+      </ul>
+    </section>
+    <section>
+      <h3>What is simulated</h3>
+      <ul>
+        <li>Replies are scripted. A live version would use a language model with strict safety rules and a clear route to human helplines.</li>
+        <li>Nothing is saved. Closing or exiting clears everything.</li>
+      </ul>
+    </section>
+    <section>
+      <h3>Before real users</h3>
+      <ul>
+        <li>Review by clinicians, lawyers and survivor-support organisations.</li>
+        <li>Confirm every helpline number and the NCCIA portal address.</li>
+        <li>Data protection plan: no accounts, no stored chats, no analytics on conversations.</li>
+        <li>Test with people who have lived experience, with consent and care.</li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="device" id="device" aria-label="FIRST HOUR app prototype">
+    <header class="top">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="var(--glow-soft)"/>
+          <circle cx="16" cy="14.5" r="6.2" fill="var(--glow)"/>
+          <path d="M4.5 25c4.2-3.2 8.2-4.4 11.5-4.4S23.300 21.800 27.500 25" fill="none" stroke="var(--primary)" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span>FIRST HOUR</span>
+      </div>
+      <div class="top-r">
+        <div class="seg" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+          <button type="button" data-lang="ur" aria-pressed="false" aria-label="Roman Urdu">UR</button>
+        </div>
+        <button type="button" class="exit" id="exitBtn" data-act="exit"></button>
+      </div>
+    </header>
+    <div class="privacy" id="privacy"></div>
+    <div class="view" id="view"></div>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </main>
+</div>
+
+<div class="cover" id="cover" hidden>
+  <h1>Notes</h1>
+  <h2>Grocery list</h2>
+  <ul>
+    <li><i></i>Rice, 5 kg</li>
+    <li><i></i>Atta</li>
+    <li><i></i>Cooking oil</li>
+    <li><i></i>Tea</li>
+    <li><i></i>Lemons</li>
+    <li><i></i>Onions</li>
+  </ul>
+  <button type="button" class="back" data-act="return">Return</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
